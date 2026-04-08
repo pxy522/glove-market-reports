@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>社交媒体话题分析 - 户外手套</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #f5f7fa;
+            color: #333;
+        }
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px 40px;
+        }
+        .header h1 { font-size: 28px; margin-bottom: 8px; }
+        .header p { opacity: 0.9; font-size: 14px; }
+        .nav {
+            background: white;
+            padding: 12px 40px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        .nav-home {
+            display: inline-block;
+            color: #667eea;
+            text-decoration: none;
+            padding: 6px 14px;
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 8px;
+            border: 1px solid #667eea;
+        }
+        .nav-home:hover { background: #667eea; color: white; }
+        .nav-groups { display: flex; gap: 24px; flex-wrap: wrap; margin-top: 8px; }
+        .nav-group { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+        .nav-group-label {
+            font-size: 12px;
+            font-weight: 600;
+            color: #764ba2;
+            padding: 4px 8px;
+            background: #f0e6ff;
+            border-radius: 4px;
+            white-space: nowrap;
+        }
+        .nav-group a {
+            color: #667eea;
+            text-decoration: none;
+            padding: 4px 10px;
+            border-radius: 6px;
+            font-size: 13px;
+            white-space: nowrap;
+        }
+        .nav-group a:hover { background: #667eea; color: white; }
+        .container { max-width: 1400px; margin: 0 auto; padding: 20px 40px; }
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 16px;
+            margin-bottom: 30px;
+        }
+        .stat-card {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+        }
+        .stat-card .label { font-size: 13px; color: #666; margin-bottom: 4px; }
+        .stat-card .value { font-size: 28px; font-weight: 700; color: #333; }
+        .section {
+            background: white;
+            border-radius: 10px;
+            padding: 24px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+        }
+        .section h2 {
+            font-size: 18px;
+            margin-bottom: 16px;
+            color: #333;
+            border-bottom: 2px solid #667eea;
+            padding-bottom: 8px;
+        }
+        .chart-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(600px, 1fr));
+            gap: 20px;
+        }
+        .chart-container {
+            background: white;
+            border-radius: 10px;
+            padding: 16px;
+        }
+        .footer {
+            text-align: center;
+            padding: 30px;
+            color: #999;
+            font-size: 12px;
+        }
+        @media (max-width: 768px) {
+            .container { padding: 10px; }
+            .chart-grid { grid-template-columns: 1fr; }
+            .stats-grid { grid-template-columns: repeat(2, 1fr); }
+            .nav-groups { flex-direction: column; gap: 8px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>社交媒体话题分析 - 户外手套</h1>
+        <p>Generated: 2026-04-09 02:18</p>
+    </div>
+
+    
+    <div class="nav">
+        <a class="nav-home" href="master_dashboard.html">总览</a>
+        <div class="nav-groups">
+            
+            <div class="nav-group">
+                <span class="nav-group-label">摩托车手套</span>
+                
+                <a href="amazon_motorcycle_gloves_best_sellers.html">Amazon 销量排名</a>
+                
+                <a href="amazon_motorcycle_gloves_avg_customer_review.html">Amazon 用户评价排名</a>
+                
+                <a href="taobao_motorcycle_gloves_sale.html">淘宝 销量排序</a>
+                
+                <a href="taobao_motorcycle_gloves_credit.html">淘宝 综合排序</a>
+                
+                <a href="comparison_motorcycle_gloves.html">跨平台对比</a>
+                
+                <a href="social_motorcycle_gloves.html">社交媒体</a>
+                
+            </div>
+            
+            <div class="nav-group">
+                <span class="nav-group-label">电加热手套</span>
+                
+                <a href="amazon_electric_heated_gloves_best_sellers.html">Amazon 销量排名</a>
+                
+                <a href="amazon_electric_heated_gloves_avg_customer_review.html">Amazon 用户评价排名</a>
+                
+                <a href="taobao_electric_heated_gloves_sale.html">淘宝 销量排序</a>
+                
+                <a href="taobao_electric_heated_gloves_credit.html">淘宝 综合排序</a>
+                
+                <a href="comparison_electric_heated_gloves.html">跨平台对比</a>
+                
+                <a href="social_electric_heated_gloves.html">社交媒体</a>
+                
+            </div>
+            
+            <div class="nav-group">
+                <span class="nav-group-label">户外手套</span>
+                
+                <a href="amazon_outdoor_gloves_best_sellers.html">Amazon 销量排名</a>
+                
+                <a href="amazon_outdoor_gloves_avg_customer_review.html">Amazon 用户评价排名</a>
+                
+                <a href="taobao_outdoor_gloves_sale.html">淘宝 销量排序</a>
+                
+                <a href="taobao_outdoor_gloves_credit.html">淘宝 综合排序</a>
+                
+                <a href="comparison_outdoor_gloves.html">跨平台对比</a>
+                
+                <a href="social_outdoor_gloves.html">社交媒体</a>
+                
+            </div>
+            
+        </div>
+    </div>
+    
+
+    <div class="container">
+        
+        <div class="stats-grid">
+            
+            <div class="stat-card">
+                <div class="label">小红书帖子</div>
+                <div class="value">300</div>
+            </div>
+            
+            <div class="stat-card">
+                <div class="label">Reddit帖子</div>
+                <div class="value">5</div>
+            </div>
+            
+        </div>
+        
+
+        
+        <div class="section">
+            <h2>小红书 - 话题分析</h2>
+            
+            <div class="chart-grid">
+                
+                <div class="chart-container">
+                    <div>                        <script>window.PlotlyConfig = {MathJaxConfig: 'local'};</script>
+        <script charset="utf-8" src="https://cdn.plot.ly/plotly-3.4.0.min.js" integrity="sha256-KEmPoupLpFyGMyGAiOsiNDbKDKAvxXAn/W+oQa0ZAfk=" crossorigin="anonymous"></script>                <div id="39014ac5-124f-49b8-9dec-7f4b414d1dc9" class="plotly-graph-div" style="height:100%; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("39014ac5-124f-49b8-9dec-7f4b414d1dc9")) {                    Plotly.newPlot(                        "39014ac5-124f-49b8-9dec-7f4b414d1dc9",                        [{"labels":["\u9a91\u884c\u624b\u5957\u5b89\u5168\u9632\u62a4","\u6027\u4ef7\u6bd4\u4e0e\u5e73\u4ef7\u66ff\u4ee3\u65b9\u6848\uff08\u52b3\u4fdd\u624b\u5957\u3001\u8fea\u5361\u4fac\u7b49\uff09","\u5f92\u6b65\u767b\u5c71\u624b\u5957\u9009\u62e9\u4e0e\u63a8\u8350","\u6218\u672f\u624b\u5957\u6d4b\u8bc4\u4e0e\u8ba8\u8bba","\u51ac\u5b63\u4fdd\u6696\u624b\u5957\uff08\u9632\u98ce\u9632\u6c34\uff09","\u96ea\u5c71\u002f\u9ad8\u6d77\u62d4\u624b\u5957\u9009\u8d2d","\u54c1\u724c\u5bf9\u6bd4\uff08\u59cb\u7956\u9e1f\u3001\u51ef\u4e50\u77f3\u3001OR\u3001montbell\u7b49\uff09","\u6237\u5916\u9632\u6652\u624b\u5957","\u624b\u5957\u8010\u7528\u6027\u4e0e\u4f7f\u7528\u5bff\u547d","\u65b0\u624b\u88c5\u5907\u6e05\u5355\u4e2d\u7684\u624b\u5957\u63a8\u8350"],"marker":{"colors":["#2ECC71","#2ECC71","#2ECC71","#2ECC71","#2ECC71","#95A5A6","#2ECC71","#2ECC71","#E74C3C","#95A5A6"]},"parents":["","","","","","","","","",""],"textinfo":"label+value","values":[30,30,30,20,20,20,20,20,20,10],"type":"treemap"}],                        {"template":{"data":{"barpolar":[{"marker":{"line":{"color":"white","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"bar":[{"error_x":{"color":"#2a3f5f"},"error_y":{"color":"#2a3f5f"},"marker":{"line":{"color":"white","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"carpet":[{"aaxis":{"endlinecolor":"#2a3f5f","gridcolor":"#C8D4E3","linecolor":"#C8D4E3","minorgridcolor":"#C8D4E3","startlinecolor":"#2a3f5f"},"baxis":{"endlinecolor":"#2a3f5f","gridcolor":"#C8D4E3","linecolor":"#C8D4E3","minorgridcolor":"#C8D4E3","startlinecolor":"#2a3f5f"},"type":"carpet"}],"choropleth":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"choropleth"}],"contourcarpet":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"contourcarpet"}],"contour":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"contour"}],"heatmap":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"heatmap"}],"histogram2dcontour":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"histogram2dcontour"}],"histogram2d":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"histogram2d"}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"mesh3d":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"mesh3d"}],"parcoords":[{"line":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"parcoords"}],"pie":[{"automargin":true,"type":"pie"}],"scatter3d":[{"line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatter3d"}],"scattercarpet":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattercarpet"}],"scattergeo":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattergeo"}],"scattergl":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattergl"}],"scattermapbox":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattermapbox"}],"scattermap":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattermap"}],"scatterpolargl":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterpolargl"}],"scatterpolar":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterpolar"}],"scatter":[{"fillpattern":{"fillmode":"overlay","size":10,"solidity":0.2},"type":"scatter"}],"scatterternary":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterternary"}],"surface":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"surface"}],"table":[{"cells":{"fill":{"color":"#EBF0F8"},"line":{"color":"white"}},"header":{"fill":{"color":"#C8D4E3"},"line":{"color":"white"}},"type":"table"}]},"layout":{"annotationdefaults":{"arrowcolor":"#2a3f5f","arrowhead":0,"arrowwidth":1},"autotypenumbers":"strict","coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]],"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]},"colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#2a3f5f"},"geo":{"bgcolor":"white","lakecolor":"white","landcolor":"white","showlakes":true,"showland":true,"subunitcolor":"#C8D4E3"},"hoverlabel":{"align":"left"},"hovermode":"closest","mapbox":{"style":"light"},"paper_bgcolor":"white","plot_bgcolor":"white","polar":{"angularaxis":{"gridcolor":"#EBF0F8","linecolor":"#EBF0F8","ticks":""},"bgcolor":"white","radialaxis":{"gridcolor":"#EBF0F8","linecolor":"#EBF0F8","ticks":""}},"scene":{"xaxis":{"backgroundcolor":"white","gridcolor":"#DFE8F3","gridwidth":2,"linecolor":"#EBF0F8","showbackground":true,"ticks":"","zerolinecolor":"#EBF0F8"},"yaxis":{"backgroundcolor":"white","gridcolor":"#DFE8F3","gridwidth":2,"linecolor":"#EBF0F8","showbackground":true,"ticks":"","zerolinecolor":"#EBF0F8"},"zaxis":{"backgroundcolor":"white","gridcolor":"#DFE8F3","gridwidth":2,"linecolor":"#EBF0F8","showbackground":true,"ticks":"","zerolinecolor":"#EBF0F8"}},"shapedefaults":{"line":{"color":"#2a3f5f"}},"ternary":{"aaxis":{"gridcolor":"#DFE8F3","linecolor":"#A2B1C6","ticks":""},"baxis":{"gridcolor":"#DFE8F3","linecolor":"#A2B1C6","ticks":""},"bgcolor":"white","caxis":{"gridcolor":"#DFE8F3","linecolor":"#A2B1C6","ticks":""}},"title":{"x":0.05},"xaxis":{"automargin":true,"gridcolor":"#EBF0F8","linecolor":"#EBF0F8","ticks":"","title":{"standoff":15},"zerolinecolor":"#EBF0F8","zerolinewidth":2},"yaxis":{"automargin":true,"gridcolor":"#EBF0F8","linecolor":"#EBF0F8","ticks":"","title":{"standoff":15},"zerolinecolor":"#EBF0F8","zerolinewidth":2}}},"title":{"text":"\u8bdd\u9898\u70ed\u5ea6"}},                        {"responsive": true, "displayModeBar": true}                    )                };            </script>        </div>
+                </div>
+                
+                <div class="chart-container">
+                    <div>                        <script>window.PlotlyConfig = {MathJaxConfig: 'local'};</script>
+        <script charset="utf-8" src="https://cdn.plot.ly/plotly-3.4.0.min.js" integrity="sha256-KEmPoupLpFyGMyGAiOsiNDbKDKAvxXAn/W+oQa0ZAfk=" crossorigin="anonymous"></script>                <div id="d24f224a-8667-4204-a645-513e414678c9" class="plotly-graph-div" style="height:100%; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("d24f224a-8667-4204-a645-513e414678c9")) {                    Plotly.newPlot(                        "d24f224a-8667-4204-a645-513e414678c9",                        [{"marker":{"color":["#2ECC71","#2ECC71","#2ECC71","#2ECC71","#2ECC71","#95A5A6","#2ECC71","#2ECC71","#E74C3C","#95A5A6"],"opacity":0.7,"size":[30,30,30,20,20,20,20,20,20,10]},"mode":"markers+text","text":["\u9a91\u884c\u624b\u5957\u5b89\u5168\u9632\u62a4","\u6027\u4ef7\u6bd4\u4e0e\u5e73\u4ef7\u66ff\u4ee3\u65b9\u6848\uff08\u52b3\u4fdd\u624b\u5957\u3001\u8fea\u5361\u4fac\u7b49\uff09","\u5f92\u6b65\u767b\u5c71\u624b\u5957\u9009\u62e9\u4e0e\u63a8\u8350","\u6218\u672f\u624b\u5957\u6d4b\u8bc4\u4e0e\u8ba8\u8bba","\u51ac\u5b63\u4fdd\u6696\u624b\u5957\uff08\u9632\u98ce\u9632\u6c34\uff09","\u96ea\u5c71\u002f\u9ad8\u6d77\u62d4\u624b\u5957\u9009\u8d2d","\u54c1\u724c\u5bf9\u6bd4\uff08\u59cb\u7956\u9e1f\u3001\u51ef\u4e50\u77f3\u3001OR\u3001montbell\u7b49\uff09","\u6237\u5916\u9632\u6652\u624b\u5957","\u624b\u5957\u8010\u7528\u6027\u4e0e\u4f7f\u7528\u5bff\u547d","\u65b0\u624b\u88c5\u5907\u6e05\u5355\u4e2d\u7684\u624b\u5957\u63a8\u8350"],"textposition":"top center","x":[0,1,2,3,4,5,6,7,8,9],"y":[1,1,1,1,1,0,1,1,-1,0],"type":"scatter"}],                        {"template":{"data":{"barpolar":[{"marker":{"line":{"color":"white","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"bar":[{"error_x":{"color":"#2a3f5f"},"error_y":{"color":"#2a3f5f"},"marker":{"line":{"color":"white","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"carpet":[{"aaxis":{"endlinecolor":"#2a3f5f","gridcolor":"#C8D4E3","linecolor":"#C8D4E3","minorgridcolor":"#C8D4E3","startlinecolor":"#2a3f5f"},"baxis":{"endlinecolor":"#2a3f5f","gridcolor":"#C8D4E3","linecolor":"#C8D4E3","minorgridcolor":"#C8D4E3","startlinecolor":"#2a3f5f"},"type":"carpet"}],"choropleth":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"choropleth"}],"contourcarpet":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"contourcarpet"}],"contour":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"contour"}],"heatmap":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"heatmap"}],"histogram2dcontour":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"histogram2dcontour"}],"histogram2d":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"histogram2d"}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"mesh3d":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"mesh3d"}],"parcoords":[{"line":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"parcoords"}],"pie":[{"automargin":true,"type":"pie"}],"scatter3d":[{"line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatter3d"}],"scattercarpet":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattercarpet"}],"scattergeo":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattergeo"}],"scattergl":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattergl"}],"scattermapbox":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattermapbox"}],"scattermap":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattermap"}],"scatterpolargl":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterpolargl"}],"scatterpolar":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterpolar"}],"scatter":[{"fillpattern":{"fillmode":"overlay","size":10,"solidity":0.2},"type":"scatter"}],"scatterternary":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterternary"}],"surface":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"surface"}],"table":[{"cells":{"fill":{"color":"#EBF0F8"},"line":{"color":"white"}},"header":{"fill":{"color":"#C8D4E3"},"line":{"color":"white"}},"type":"table"}]},"layout":{"annotationdefaults":{"arrowcolor":"#2a3f5f","arrowhead":0,"arrowwidth":1},"autotypenumbers":"strict","coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]],"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]},"colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#2a3f5f"},"geo":{"bgcolor":"white","lakecolor":"white","landcolor":"white","showlakes":true,"showland":true,"subunitcolor":"#C8D4E3"},"hoverlabel":{"align":"left"},"hovermode":"closest","mapbox":{"style":"light"},"paper_bgcolor":"white","plot_bgcolor":"white","polar":{"angularaxis":{"gridcolor":"#EBF0F8","linecolor":"#EBF0F8","ticks":""},"bgcolor":"white","radialaxis":{"gridcolor":"#EBF0F8","linecolor":"#EBF0F8","ticks":""}},"scene":{"xaxis":{"backgroundcolor":"white","gridcolor":"#DFE8F3","gridwidth":2,"linecolor":"#EBF0F8","showbackground":true,"ticks":"","zerolinecolor":"#EBF0F8"},"yaxis":{"backgroundcolor":"white","gridcolor":"#DFE8F3","gridwidth":2,"linecolor":"#EBF0F8","showbackground":true,"ticks":"","zerolinecolor":"#EBF0F8"},"zaxis":{"backgroundcolor":"white","gridcolor":"#DFE8F3","gridwidth":2,"linecolor":"#EBF0F8","showbackground":true,"ticks":"","zerolinecolor":"#EBF0F8"}},"shapedefaults":{"line":{"color":"#2a3f5f"}},"ternary":{"aaxis":{"gridcolor":"#DFE8F3","linecolor":"#A2B1C6","ticks":""},"baxis":{"gridcolor":"#DFE8F3","linecolor":"#A2B1C6","ticks":""},"bgcolor":"white","caxis":{"gridcolor":"#DFE8F3","linecolor":"#A2B1C6","ticks":""}},"title":{"x":0.05},"xaxis":{"automargin":true,"gridcolor":"#EBF0F8","linecolor":"#EBF0F8","ticks":"","title":{"standoff":15},"zerolinecolor":"#EBF0F8","zerolinewidth":2},"yaxis":{"automargin":true,"gridcolor":"#EBF0F8","linecolor":"#EBF0F8","ticks":"","title":{"standoff":15},"zerolinecolor":"#EBF0F8","zerolinewidth":2}}},"title":{"text":"\u8bdd\u9898\u60c5\u611f"},"yaxis":{"title":{"text":"Sentiment (positive \u2192 negative)"}},"xaxis":{"title":{"text":"Topic Index"}}},                        {"responsive": true, "displayModeBar": true}                    )                };            </script>        </div>
+                </div>
+                
+            </div>
+            
+            <div style="margin-top:16px;padding:16px;background:#f8f9fa;border-radius:8px;font-size:14px;line-height:1.8;">
+                <b>推荐/Recommendations:</b><br>- 迪卡侬防水保暖骑行手套（高性价比，多次被提及适合入门和雪山）<br>- 凯乐石徒步/攀冰手套（国产硬核防护，口碑较好）<br>- 始祖鸟 Arc'teryx Givet Glove（高端户外手套，品质认可度高）<br>- Outdoor Research（OR）户外手套（薄厚系列齐全，冬季户外首选）<br>- 劳保手套（10-20元极致性价比，被多位用户推荐用于日常骑行）<br><br><b>关注点/Concerns:</b><br>- 耐用性不足：部分品牌手套（如超级技师）使用不足一年即损坏<br>- 雪山/极端环境下保暖性是否达标，尤其是迪卡侬等平价产品<br>- 手套容易丢失（单只丢失问题被多次提及）<br>- 夏季骑行/徒步是否有必要佩戴手套，防晒与透气性的平衡<br>- 高价品牌手套性价比争议，是否值得投入<br><br><b>趋势/Trends:</b><br>- 平价替代风潮兴起：劳保手套、迪卡侬等低价产品被大量用户验证可用，「穷鬼性价比」内容持续走热<br>- 战术/军事风手套渗透户外圈：战术手套从小众走向大众，兼顾功能性与外观，吸引年轻用户<br>- 场景细分需求增强：用户开始区分骑行、徒步、雪山、攀冰、防晒等不同场景，单一手套难以满足全需求<br>- 女性户外用户崛起：多篇内容专门面向女生徒步装备，手套选购内容中女性视角明显增多<br>- 内容种草向实测转型：用户更倾向于分享真实使用体验和拆解测评，而非单纯的外观展示<br>
+            </div>
+            
+        </div>
+        
+    </div>
+
+    <div class="footer">
+        Generated by Market Research Pipeline | Amazon, Taobao, Xiaohongshu, Reddit
+    </div>
+</body>
+</html>
